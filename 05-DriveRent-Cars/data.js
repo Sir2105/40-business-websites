@@ -1,0 +1,9 @@
+const CARS=[
+{id:1,name:"Suzuki Mehran",type:"Economy",seats:4,gear:"Manual",price:3500,emoji:"🚗"},
+{id:2,name:"Suzuki Alto",type:"Economy",seats:4,gear:"Automatic",price:4500,emoji:"🚙"},
+{id:3,name:"Toyota Corolla",type:"Sedan",seats:5,gear:"Automatic",price:8000,emoji:"🚘"},
+{id:4,name:"Honda Civic",type:"Sedan",seats:5,gear:"Automatic",price:11000,emoji:"🏎️"},
+{id:5,name:"Toyota Fortuner",type:"SUV",seats:7,gear:"Automatic",price:22000,emoji:"🛻"},
+{id:6,name:"Kia Sportage",type:"SUV",seats:5,gear:"Automatic",price:15000,emoji:"🚙"},
+{id:7,name:"Toyota Hiace",type:"Van",seats:14,gear:"Manual",price:14000,emoji:"🚐"},
+{id:8,name:"Suzuki Bolan",type:"Van",seats:7,gear:"Manual",price:5000,emoji:"🚐"}];

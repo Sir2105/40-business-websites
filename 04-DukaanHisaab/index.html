@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DukaanHisaab — Shop Accounts</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#">Dukaan<span>Hisaab</span></a><nav><a href="#dash">Dashboard</a><a href="#products">Products</a><a href="#customers">Udhaar</a></nav>
+<button id="resetBtn" class="ghost">Reset Demo Data</button></header>
+<main id="dash"><h1>Dukaan ka hisaab, asan.</h1>
+<div class="stats"><div class="stat">Aaj ki Sale<br><b id="stSale">Rs. 0</b></div>
+<div class="stat">Total Profit<br><b id="stProfit">Rs. 0</b></div>
+<div class="stat">Udhaar Baqi<br><b id="stUdhaar">Rs. 0</b></div>
+<div class="stat">Stock Value<br><b id="stStock">Rs. 0</b></div></div></main>
+<section class="box" id="products"><h2>Products &amp; Stock</h2>
+<div class="tools"><input id="search" type="search" placeholder="Search products..."></div>
+<table><thead><tr><th>Product</th><th>Price</th><th>Stock</th><th>Sale</th></tr></thead><tbody id="pBody"></tbody></table>
+<h3>Naya Product</h3><form id="pForm"><div class="tools">
+<input id="pName" placeholder="Name" required><input id="pPrice" type="number" placeholder="Sale price" required>
+<input id="pCost" type="number" placeholder="Cost price" required><input id="pStock" type="number" placeholder="Stock" required>
+<button>Add Product</button></div></form></section>
+<section class="box" id="customers"><h2>Customers &amp; Udhaar</h2>
+<table><thead><tr><th>Name</th><th>Phone</th><th>Udhaar</th><th>Action</th></tr></thead><tbody id="cBody"></tbody></table>
+<h3>Naya Customer</h3><form id="cForm"><div class="tools">
+<input id="cName" placeholder="Name" required><input id="cPhone" placeholder="Phone" required>
+<input id="cUdhaar" type="number" placeholder="Udhaar (Rs.)" value="0"><button>Add Customer</button></div></form>
+<p class="muted">WhatsApp reminder ke liye placeholder number 0301-2481127 hai — asal number app.js mein lagao. Data is browser mein save hota hai.</p></section>
+<footer>© DukaanHisaab · Apni dukaan, apna hisaab · WhatsApp: <a href="https://wa.me/923012481127">0301-2481127</a> · Email: <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>

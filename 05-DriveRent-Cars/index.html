@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DriveRent — Car Rental</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#">Drive<span>Rent</span></a><nav><a href="#cars">Cars</a><a href="#book">Book</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#book">Book a Car</a></header>
+<section class="hero"><div><p class="tag">With Driver · Self Drive</p><h1>Gaari chahiye?<br>Bas book karo.</h1>
+<p>Shaadi, safar ya roz ka kaam — saaf suthri gaari, saaf qeemat, WhatsApp par booking.</p><a class="btn" href="#cars">Cars Dekho</a></div><div class="hero-art">🚗</div></section>
+<section class="strip"><span>✅ Saaf Gaariyan</span><span>👨‍✈️ Driver Available</span><span>💵 Cash Payment</span><span>📞 24/7 WhatsApp</span></section>
+<main id="cars"><h2>Our Cars</h2><div class="tools"><input id="search" type="search" placeholder="Search cars...">
+<select id="type"><option value="all">All Types</option><option>Economy</option><option>Sedan</option><option>SUV</option><option>Van</option></select>
+<select id="sort"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></div>
+<div id="grid" class="grid"></div><p id="empty" class="empty" hidden>Koi gaari nahi mili.</p></main>
+<section id="book" class="box"><h2>Book Your Car</h2>
+<form id="bookForm"><div class="field"><label>Car</label><select id="bCar"></select></div>
+<div class="field"><label>Pickup Date</label><input type="date" id="bFrom" required></div>
+<div class="field"><label>Return Date</label><input type="date" id="bTo" required></div>
+<div class="field"><label>Driver</label><select id="bDriver"><option value="0">Self Drive</option><option value="2000">With Driver (+Rs. 2,000/day)</option></select></div>
+<div class="field"><label>Your Name</label><input id="bName" required></div>
+<div class="field"><label>Phone</label><input id="bPhone" required></div>
+<p id="summary" class="muted"></p><button type="submit">Book on WhatsApp</button></form></section>
+<section id="contact" class="box"><h2>Contact</h2><p>WhatsApp: <b>0301-2481127</b> (placeholder — asal number app.js mein lagao)</p></section>
+<footer>© DriveRent Cars · WhatsApp: <a href="https://wa.me/923012481127">0301-2481127</a> · Email: <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></footer><script src="data.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zaiqa Restaurant — Order Online</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#">Zaiqa<span>Restaurant</span></a><nav><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<button id="cartBtn">Cart (<span id="cartCount">0</span>)</button></header>
+<section class="hero"><div><p class="tag">Fresh · Hot · Cash on Delivery</p><h1>Zaiqa jo yaad<br>reh jaye.</h1>
+<p>Biryani, karahi, BBQ aur fast food — ghar baithe order karo, paisay delivery par do.</p><a class="btn" href="#menu">Menu Dekho</a></div><div class="hero-art">🍗</div></section>
+<section class="strip"><span>🛵 40-min Delivery</span><span>💵 Cash on Delivery</span><span>🔥 Fresh &amp; Hot</span><span>📞 WhatsApp Order</span></section>
+<main id="menu"><h2>Our Menu</h2><div class="tools"><input id="search" type="search" placeholder="Search dishes...">
+<select id="category"><option value="all">All Categories</option><option>Rice</option><option>Karahi</option><option>Fast Food</option><option>BBQ</option><option>Drinks</option><option>Dessert</option></select>
+<select id="sort"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></div>
+<div id="grid" class="grid"></div><p id="empty" class="empty" hidden>Koi dish nahi mili.</p></main>
+<section id="about" class="box"><h2>About Zaiqa</h2><p>Zaiqa Restaurant roz fresh khana banata hai. Delivery charge Rs. 150, Rs. 2,000 se upar order par free.</p></section>
+<section id="contact" class="box"><h2>Contact</h2><p>WhatsApp: <b>0301-2481127</b> (placeholder — asal number app.js mein lagao)</p></section>
+<aside id="drawer" class="drawer"><div class="row"><h2>Your Order</h2><button class="ghost" id="closeBtn">Close</button></div>
+<div id="cartItems"></div><p>Subtotal: <b id="subtotal">Rs. 0</b></p><p>Delivery: <b id="delivery">Rs. 150</b></p><p>Total: <b id="total">Rs. 0</b></p>
+<form id="checkout"><div class="field"><label>Name</label><input required id="cName"></div>
+<div class="field"><label>Phone</label><input required id="cPhone"></div>
+<div class="field"><label>Address</label><textarea required id="cAddr"></textarea></div>
+<button type="submit" style="width:100%">Order on WhatsApp (COD)</button></form></aside>
+<footer>© Zaiqa Restaurant · Cash on Delivery · WhatsApp: <a href="https://wa.me/923012481127">0301-2481127</a> · Email: <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>

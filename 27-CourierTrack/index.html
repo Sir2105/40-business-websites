@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CourierTrack — Delivery Tracking Software</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#">Courier<span>Track</span></a><nav><a href="#track">Track Parcel</a><a href="#dash">Dashboard</a><a href="#parcels">Parcels</a><a href="#add">Book Parcel</a></nav>
+<button id="resetBtn" class="ghost">Reset Demo Data</button></header>
+<main id="track"><p class="tag">Delivery Tracking Software</p><h1>Track your parcel in seconds.</h1>
+<p class="muted">Enter a tracking ID to see the live status timeline. Try a sample: <b>CT-1001</b> or <b>CT-1002</b>.</p>
+<form id="trackForm"><div class="tools"><input id="trackInput" placeholder="Enter tracking ID, e.g. CT-1001" required>
+<button>Track</button></div></form>
+<div id="trackResult"></div></main>
+<section class="box" id="dash"><h2>Dashboard</h2>
+<div class="stats">
+<div class="stat">Total Parcels<b id="stTotal">0</b></div>
+<div class="stat">In Transit / Out<b id="stTransit">0</b></div>
+<div class="stat">Delivered<b id="stDelivered">0</b></div>
+<div class="stat">COD To Collect<b id="stCod">Rs. 0</b></div></div></section>
+<section class="box" id="parcels"><h2>Parcels</h2>
+<div class="tools"><input id="search" type="search" placeholder="Search tracking ID, receiver or city...">
+<select id="statusFilter"><option value="">All Statuses</option><option value="booked">Booked</option><option value="in-transit">In Transit</option><option value="out-for-delivery">Out for Delivery</option><option value="delivered">Delivered</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>Tracking ID</th><th>Receiver</th><th>Route</th><th>COD</th><th>Status</th><th>Actions</th></tr></thead>
+<tbody id="pBody"></tbody></table></div><p id="emptyMsg" class="empty" hidden>No parcels match your search.</p></section>
+<section class="box" id="add"><h2 id="formTitle">Book a Parcel</h2>
+<form id="pForm"><div class="form-grid">
+<label>Sender<input id="fSender" required placeholder="Sender name / store"></label>
+<label>Receiver<input id="fReceiver" required placeholder="Receiver name"></label>
+<label>Receiver Phone (WhatsApp)<input id="fPhone" required placeholder="0300-1234567"></label>
+<label>From City<input id="fFrom" required placeholder="Lahore"></label>
+<label>To City<input id="fTo" required placeholder="Karachi"></label>
+<label>COD Amount (Rs.)<input id="fCod" type="number" min="0" value="0" required></label>
+<label>Status<select id="fStatus"><option value="booked">Booked</option><option value="in-transit">In Transit</option><option value="out-for-delivery">Out for Delivery</option><option value="delivered">Delivered</option></select></label>
+<button id="saveBtn">Book Parcel</button><button type="button" id="cancelEdit" class="ghost" hidden>Cancel Edit</button>
+</div></form>
+<p class="muted">A tracking ID (e.g. CT-1008) is generated automatically when you book a parcel.</p></section>
+<footer><b>CourierTrack</b> · Booked to delivered, always visible.<br>
+Contact: <a href="https://wa.me/923012481127" target="_blank" rel="noopener">WhatsApp 0301-2481127</a> ·
+<a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a><br>
+<span class="muted-light">Demo software — data is saved in this browser only (localStorage).</span></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>

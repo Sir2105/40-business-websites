@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GlowStudio Salon — Book Appointment</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#">Glow<span>Studio</span></a><nav><a href="#services">Services</a><a href="#book">Book</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#book">Book Appointment</a></header>
+<section class="hero"><div><p class="tag">Hair · Makeup · Skin</p><h1>Glow jo sab<br>ko nazar aaye.</h1>
+<p>Apni pasand ki service, stylist aur time chuno — appointment WhatsApp par confirm ho jayegi.</p><a class="btn" href="#services">Services Dekho</a></div><div class="hero-art">💄</div></section>
+<section class="strip"><span>✂️ Expert Stylists</span><span>👰 Bridal Packages</span><span>🧴 Premium Products</span><span>📅 Easy Booking</span></section>
+<main id="services"><h2>Our Services</h2><div class="tools"><input id="search" type="search" placeholder="Search services...">
+<select id="category"><option value="all">All Categories</option><option>Hair</option><option>Makeup</option><option>Skin</option><option>Nails</option><option>Mehndi</option></select>
+<select id="sort"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></div>
+<div id="grid" class="grid"></div><p id="empty" class="empty" hidden>Koi service nahi mili.</p></main>
+<section id="book" class="box"><h2>Book Appointment</h2>
+<form id="bookForm"><div class="field"><label>Service</label><select id="bService" required></select></div>
+<div class="field"><label>Stylist</label><select id="bStylist"></select></div>
+<div class="field"><label>Date</label><input type="date" id="bDate" required></div>
+<div class="field"><label>Time</label><select id="bTime"></select></div>
+<div class="field"><label>Your Name</label><input id="bName" required></div>
+<div class="field"><label>Phone</label><input id="bPhone" required></div>
+<p id="summary" class="muted"></p><button type="submit">Confirm on WhatsApp</button></form>
+<h3>Meri Bookings (is browser mein)</h3><div id="myBookings"></div></section>
+<section id="contact" class="box"><h2>Contact</h2><p>WhatsApp: <b>0301-2481127</b> (placeholder — asal number app.js mein lagao) · Open 10 AM – 8 PM</p></section>
+<footer>© GlowStudio Salon · WhatsApp: <a href="https://wa.me/923012481127">0301-2481127</a> · Email: <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></footer><script src="data.js"></script><script src="app.js"></script></body></html>

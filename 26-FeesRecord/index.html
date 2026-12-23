@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FeesRecord — School Fees Record Software</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#">Fees<span>Record</span></a><nav><a href="#dash">Dashboard</a><a href="#students">Students</a><a href="#add">Add Student</a></nav>
+<button id="resetBtn" class="ghost">Reset Demo Data</button></header>
+<main id="dash"><p class="tag">School Fees Record</p><h1>Who has paid, who is pending — at a glance.</h1>
+<p class="muted">Pending amount is calculated automatically from monthly fee and paid months. Send a WhatsApp reminder to parents in one tap.</p>
+<div class="stats">
+<div class="stat">Total Students<b id="stTotal">0</b></div>
+<div class="stat">Fees Collected<b id="stCollected">Rs. 0</b></div>
+<div class="stat">Fees Pending<b id="stPending">Rs. 0</b></div>
+<div class="stat">Defaulters<b id="stDefaulters">0</b></div></div></main>
+<section class="box" id="students"><h2>Students</h2>
+<div class="tools"><input id="search" type="search" placeholder="Search by name or roll no...">
+<select id="classFilter"><option value="">All Classes</option></select>
+<select id="statusFilter"><option value="">All Statuses</option><option value="paidup">Paid Up</option><option value="defaulter">Defaulter (Pending)</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>Student</th><th>Class / Roll</th><th>Monthly Fee</th><th>Paid</th><th>Pending</th><th>Actions</th></tr></thead>
+<tbody id="sBody"></tbody></table></div><p id="emptyMsg" class="empty" hidden>No students match your search.</p></section>
+<section class="box" id="add"><h2 id="formTitle">Add Student</h2>
+<form id="sForm"><div class="form-grid">
+<label>Student Name<input id="fName" required placeholder="e.g. Ahmed Raza"></label>
+<label>Class<input id="fClass" required placeholder="e.g. Class 5"></label>
+<label>Roll No<input id="fRoll" required placeholder="01"></label>
+<label>Parent Phone (WhatsApp)<input id="fPhone" required placeholder="0300-1234567"></label>
+<label>Monthly Fee (Rs.)<input id="fFee" type="number" min="0" required placeholder="2500"></label>
+<label>Months Billed<input id="fTotalMonths" type="number" min="1" max="12" value="6" required></label>
+<label>Months Paid<input id="fPaidMonths" type="number" min="0" max="12" value="0" required></label>
+<button id="saveBtn">Add Student</button><button type="button" id="cancelEdit" class="ghost" hidden>Cancel Edit</button>
+</div></form>
+<p class="muted">Example: 6 months billed, 4 paid, fee Rs. 2,500 → pending = 2 × 2,500 = Rs. 5,000 (auto-calculated).</p></section>
+<footer><b>FeesRecord</b> · Every rupee accounted for.<br>
+Contact: <a href="https://wa.me/923012481127" target="_blank" rel="noopener">WhatsApp 0301-2481127</a> ·
+<a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a><br>
+<span class="muted-light">Demo software — data is saved in this browser only (localStorage).</span></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>

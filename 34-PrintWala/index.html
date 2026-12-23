@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PrintWala — Printing Store</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#">Print<span>Wala</span></a><nav><a href="#list">Products</a><a href="#admin">Admin</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/923012481127" target="_blank" rel="noopener">WhatsApp 0301-2481127</a></header>
+<section class="hero"><div><p class="tag">Printing · Design · Delivery</p><h1>Jo socha,<br>wo print hua.</h1><p>Visiting cards, banners, stickers, mugs aur t-shirts — design WhatsApp par bhejo, print ghar baithe pao.</p><a class="btn" href="#list">Explore</a></div><div class="hero-art">PW</div></section>
+<section class="strip"><span>Cash on Delivery</span><span>Fast Printing</span><span>Design Help Free</span><span>All Pakistan Delivery</span></section>
+<main id="list"><div class="row"><h2>Print Products</h2><button id="cartBtn">Cart (<span id="cartCount">0</span>)</button></div><div class="tools"><input id="search" type="search" placeholder="Search products...">
+<select id="category"><option value="all">All Categories</option><option>Cards</option><option>Banners</option><option>Stickers</option><option>Gifts</option><option>Apparel</option><option>Flyers</option></select>
+<select id="sort"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></div>
+<div id="grid" class="grid"></div><p id="empty" class="empty" hidden>Nothing found. Try a different search.</p></main>
+<section id="admin" class="box"><div class="panel"><h2>Admin: Add Product</h2>
+<form id="adminForm"><div class="formgrid">
+<div class="field"><label>Product Name</label><input required id="aName" placeholder="e.g. Notebook Print"></div>
+<div class="field"><label>Category</label><input required id="aCat" placeholder="e.g. Cards"></div>
+<div class="field"><label>Price (Rs.)</label><input required id="aPrice" type="number" min="1" placeholder="1000"></div></div>
+<button type="submit">Add Product</button> <span class="muted">Admin products sirf is browser mein save hotay hain.</span></form></div></section>
+<section id="about" class="box"><h2>About PrintWala</h2><p>Design WhatsApp par bhejo, print hum karenge. Delivery charge Rs. 250, Rs. 5,000 se upar order par free. Cash on Delivery.</p></section>
+<aside id="drawer" class="drawer"><div class="row"><h2>Your Cart</h2><button class="ghost" id="closeBtn">Close</button></div>
+<div id="cartItems"></div><p>Subtotal: <b id="subtotal">Rs. 0</b></p><p>Delivery: <b id="delivery">Rs. 250</b></p><p>Total: <b id="total">Rs. 0</b></p>
+<form id="checkout"><div class="field"><label>Name</label><input required id="cName"></div>
+<div class="field"><label>Phone</label><input required id="cPhone"></div>
+<div class="field"><label>Address</label><textarea required id="cAddr"></textarea></div>
+<button type="submit" style="width:100%">Order on WhatsApp (COD)</button></form></aside>
+<section id="contact" class="box"><h2>Contact</h2><p>WhatsApp: <a href="https://wa.me/923012481127" target="_blank" rel="noopener"><b>0301-2481127</b></a><br>Email: <a href="mailto:aibcsuleman2105@gmail.com"><b>aibcsuleman2105@gmail.com</b></a></p></section>
+<footer>&copy; PrintWala &middot; WhatsApp <a href="https://wa.me/923012481127" target="_blank" rel="noopener">0301-2481127</a> &middot; <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>

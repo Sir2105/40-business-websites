@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StyleBazaar — Fashion Store Pakistan</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><a class="logo" href="#">Style<span>Bazaar</span></a>
+<nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="head-actions"><button id="adminBtn">Admin</button><button id="cartBtn">Cart (<span id="cartCount">0</span>)</button></div></header>
+<section class="hero"><div><p class="tag">New Season · Cash on Delivery</p><h1>Style jo sab ko<br>pasand aaye.</h1>
+<p>Men, women aur kids fashion — ghar baithe order karo, paisay delivery par do.</p>
+<a class="btn" href="#shop">Abhi Shopping Karo</a></div><div class="hero-art">SB</div></section>
+<section class="strip"><span>🚚 Nationwide Delivery</span><span>💵 Cash on Delivery</span><span>↩️ 7-Day Easy Exchange</span><span>✅ Quality Checked</span></section>
+<main id="shop"><h2>Shop</h2>
+<div class="tools"><input id="search" type="search" placeholder="Search products...">
+<select id="category"><option value="all">All Categories</option><option>Men</option><option>Women</option><option>Kids</option></select>
+<select id="sort"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></div>
+<div id="grid" class="grid"></div><p id="empty" class="empty" hidden>Koi product nahi mila. Search badal kar dekho.</p></main>
+<section id="about" class="box"><h2>About StyleBazaar</h2><p>StyleBazaar Pakistan ke liye asan online fashion store hai. Har product quality check ke baad bheja jata hai, aur payment delivery par hoti hai — pehle paisay bhejne ki tension nahi.</p></section>
+<section id="contact" class="box"><h2>Contact</h2><p>Order ya sawal ke liye WhatsApp karo: <b id="waText">0301-2481127</b></p></section>
+<footer>© 2026 StyleBazaar · Cash on Delivery all over Pakistan · WhatsApp: <a href="https://wa.me/923012481127">0301-2481127</a> · Email: <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></footer>
+
+<aside id="drawer" class="drawer" aria-hidden="true"><div class="drawer-head"><h3>Your Cart</h3><button id="closeCart">✕</button></div>
+<div id="cartItems"></div><p class="total">Total: <b id="cartTotal">Rs. 0</b></p>
+<form id="checkout"><input required name="name" placeholder="Apna naam"><input required name="phone" placeholder="Mobile number">
+<input required name="city" placeholder="Sheher"><textarea required name="address" placeholder="Poora address"></textarea>
+<button class="btn full" type="submit">WhatsApp par Order Bhejo (COD)</button></form></aside>
+
+<dialog id="admin"><h3>Admin — Product Add Karo</h3>
+<p class="note">Ye demo admin hai: product isi browser mein save hota hai. Live site par asal login/backend lagega.</p>
+<form id="addForm"><input required name="name" placeholder="Product naam"><input required name="price" type="number" min="1" placeholder="Qeemat (Rs.)">
+<select name="category"><option>Men</option><option>Women</option><option>Kids</option></select>
+<input name="color" type="color" value="#0f766e"><button class="btn full">Product Add Karo</button></form>
+<button id="resetBtn">Sample products wapas lao</button> <button id="closeAdmin">Band Karo</button></dialog>
+<div id="toast"></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

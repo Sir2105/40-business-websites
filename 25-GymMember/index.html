@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GymMember — Gym Membership Software</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#">Gym<span>Member</span></a><nav><a href="#dash">Dashboard</a><a href="#members">Members</a><a href="#add">Add Member</a></nav>
+<button id="resetBtn" class="ghost">Reset Demo Data</button></header>
+<main id="dash"><p class="tag">Gym Membership Software</p><h1>Members, plans and fees — all in one place.</h1>
+<p class="muted">Expiry dates are calculated automatically from the join date and plan. Send a WhatsApp reminder before a membership ends.</p>
+<div class="stats">
+<div class="stat">Total Members<b id="stTotal">0</b></div>
+<div class="stat">Expiring in 7 Days<b id="stExpiring">0</b></div>
+<div class="stat">Pending Fees<b id="stPending">Rs. 0</b></div>
+<div class="stat">Revenue (Paid Fees)<b id="stRevenue">Rs. 0</b></div></div></main>
+<section class="box" id="members"><h2>Members</h2>
+<div class="tools"><input id="search" type="search" placeholder="Search by name or phone...">
+<select id="planFilter"><option value="">All Plans</option><option value="monthly">Monthly</option><option value="quarterly">Quarterly</option><option value="yearly">Yearly</option></select>
+<select id="statusFilter"><option value="">All Statuses</option><option value="active">Active</option><option value="expiring">Expiring in 7 days</option><option value="expired">Expired</option><option value="pending">Fee Pending</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>Member</th><th>Plan</th><th>Join Date</th><th>Expiry</th><th>Fee</th><th>Actions</th></tr></thead>
+<tbody id="mBody"></tbody></table></div><p id="emptyMsg" class="empty" hidden>No members match your search.</p></section>
+<section class="box" id="add"><h2 id="formTitle">Add Member</h2>
+<form id="mForm"><div class="form-grid">
+<label>Full Name<input id="fName" required placeholder="e.g. Ali Hamza"></label>
+<label>Phone (WhatsApp)<input id="fPhone" required placeholder="0300-1234567"></label>
+<label>Plan<select id="fPlan"><option value="monthly">Monthly</option><option value="quarterly">Quarterly</option><option value="yearly">Yearly</option></select></label>
+<label>Join Date<input id="fJoin" type="date" required></label>
+<label>Fee (Rs.)<input id="fFee" type="number" min="0" required placeholder="3000"></label>
+<label>Fee Status<select id="fFeeStatus"><option value="paid">Paid</option><option value="pending">Pending</option></select></label>
+<button id="saveBtn">Add Member</button><button type="button" id="cancelEdit" class="ghost" hidden>Cancel Edit</button>
+</div></form>
+<p class="muted">Expiry is auto-calculated: monthly +1 month, quarterly +3 months, yearly +12 months from the join date.</p></section>
+<footer><b>GymMember</b> · Strong members, simple records.<br>
+Contact: <a href="https://wa.me/923012481127" target="_blank" rel="noopener">WhatsApp 0301-2481127</a> ·
+<a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a><br>
+<span class="muted-light">Demo software — data is saved in this browser only (localStorage).</span></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>

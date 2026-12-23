@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SalonBook — Salon Appointment Software</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#">Salon<span>Book</span></a><nav><a href="#dash">Dashboard</a><a href="#appointments">Appointments</a><a href="#services">Services</a></nav>
+<button id="resetBtn" class="ghost">Reset Demo Data</button></header>
+<main id="dash"><p class="tag">Salon Appointment Software</p><h1>Every booking, in one place.</h1>
+<p class="muted">Book appointments, track stylists and revenue, and send WhatsApp reminders. Data is saved in this browser.</p>
+<div class="stats">
+<div class="stat">Today's Appointments<br><b id="stToday">0</b></div>
+<div class="stat">Today's Revenue<br><b id="stRevenue">Rs. 0</b></div>
+<div class="stat">Pending Bookings<br><b id="stPending">0</b></div>
+<div class="stat">Total Appointments<br><b id="stTotal">0</b></div>
+</div></main>
+<section class="box" id="appointments"><h2>Appointments</h2>
+<div class="tools">
+<input id="search" type="search" placeholder="Search customer, phone, service or stylist...">
+<input id="filterDate" type="date" aria-label="Filter by date">
+<select id="filterStatus"><option value="">All statuses</option><option value="booked">Booked</option><option value="done">Done</option><option value="cancelled">Cancelled</option></select>
+<button id="clearFilters" class="ghost" type="button">Clear Filters</button>
+</div>
+<p id="listInfo" class="muted"></p>
+<div class="tablewrap"><table><thead><tr><th>Customer</th><th>Service</th><th>Stylist</th><th>Date &amp; Time</th><th>Price</th><th>Status</th><th>Actions</th></tr></thead>
+<tbody id="aBody"></tbody></table></div>
+<h3 id="formTitle">New Appointment</h3>
+<form id="aForm"><div class="tools">
+<input id="fCustomer" placeholder="Customer name" required>
+<input id="fPhone" placeholder="Phone (e.g. 0300-1234567)">
+<select id="fService" required></select>
+<input id="fStylist" placeholder="Stylist name" required>
+<input id="fDate" type="date" required>
+<input id="fTime" type="time" required>
+<input id="fPrice" type="number" min="0" placeholder="Price (Rs.)" required>
+<select id="fStatus"><option value="booked">Booked</option><option value="done">Done</option><option value="cancelled">Cancelled</option></select>
+<button id="saveBtn">Add Appointment</button>
+<button id="cancelEdit" class="ghost" type="button" hidden>Cancel Edit</button>
+</div></form>
+<p id="formMsg" class="muted"></p></section>
+<section class="box" id="services"><h2>Services &amp; Prices</h2>
+<div id="serviceGrid" class="grid"></div>
+<h3>Add Service</h3>
+<form id="sForm"><div class="tools">
+<input id="sName" placeholder="Service name" required>
+<input id="sPrice" type="number" min="0" placeholder="Price (Rs.)" required>
+<input id="sDuration" type="number" min="1" placeholder="Duration (minutes)" value="30" required>
+<button>Add Service</button></div></form></section>
+<footer>© SalonBook · Salon appointment software<br>
+Contact: WhatsApp <a href="https://wa.me/923012481127" target="_blank" rel="noopener">0301-2481127</a> ·
+Email <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
